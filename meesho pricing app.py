@@ -4,11 +4,11 @@ import matplotlib.pyplot as plt
 
 # --- Page setup ---
 st.set_page_config(
-    page_title="Meesho Pricing Calculator",
+    page_title="E-Commerce Pricing Calculator",
     page_icon="🛒",
     layout="centered"
 )
-st.title("🛒 Meesho Pricing Calculator with Returns & RTO")
+st.title("🛒 E-Commerce Pricing Calculator with Returns & RTO")
 st.write("Enter all parameters to calculate your precise selling price including returns and RTO costs.")
 
 # --- User Inputs ---
@@ -61,3 +61,4 @@ else:
     st.pyplot(plt)
 
 st.caption("Note: RTO is optional cost; returns are charged by Meesho. All values are fully customizable.")
+
